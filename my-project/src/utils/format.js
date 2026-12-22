@@ -1,4 +1,4 @@
-export const WHATSAPP_PHONE = '919876543210';
+export const WHATSAPP_PHONE = '917352279080';
 
 export const formatINR = (amount) => {
   const num = Math.round(Number(amount) || 0);
